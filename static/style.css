@@ -1,0 +1,156 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 50%;
+    margin: auto;
+    margin-top: 50px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#chat-box {
+    height: 300px;
+    overflow-y: scroll;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+}
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 50%;
+    margin: auto;
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+#chat-box {
+    height: 300px;
+    overflow-y: scroll;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+}
+
+.container {
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgb(21, 51, 168);
+}
+.container:hover{
+    transform: translateY(2px);
+}
+.container h1{
+    color: rgb(10, 10, 60);
+    text-align: center;
+    font-weight: bold;
+}
+.subtitle{
+    color: rgb(68, 68, 194);
+    text-align: center;
+    padding: 5px;
+    font-weight: lighter;
+
+}
+.suggestions{
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+    gap: 50px;
+    margin-bottom: 10px;
+    padding: 10px; 
+}
+.suggestions button{
+    background-color: rgb(175, 175, 238);
+    font-weight: bold;
+    font-size: medium;
+}
+.button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0px 2px 5px rgb(3, 3, 120);
+}
+#chat-box{
+    background-color: rgb(217, 217, 238);
+    border-radius: 5px;
+}
+.bot-msg{
+    background-color: rgb(79, 79, 189);
+    width: 75%;
+    height: 18%;
+    padding: 9px;
+    color: white;
+    border-radius: 10px;
+}
+.input-area{
+    border-radius: 5px;
+    /* display: flex; */
+    /* justify-content: center; */
+    gap: 15px;
+    width: 120%;
+    border-top: 10px;
+}
+.send{
+    height: 10%;
+    width: 10%;
+    background-color: rgb(55, 55, 164);
+    color: white;
+    font-weight: bold;
+    font-size: medium;
+}
+.send:hover{
+    background-color: rgb(25, 25, 116);
+}
+.user-msg{
+    height: 10%;
+    width: 60%;
+    background-color:rgb(79, 79, 189) ;
+    margin-left: 38%;
+    margin-top: 10px;
+    padding: 9px;
+    color: white;
+    border-radius: 10px;
+    
+}
+.time{
+    margin-left: 320px;
+    margin-top: 3px;
+    font-size: 12px;
+}
+.typing{
+    height: 15%;
+    width:20%;
+    border-radius:5px;
+    display: flex;
+    align-items: center;
+    padding-left: 7px;
+}
+#loading{
+    background-color: rgb(185, 185, 227);
+    
+}
